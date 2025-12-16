@@ -1,0 +1,27 @@
+{
+	"compilerOptions": {
+		/* Language and Environment */
+		"target": "es2022",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"moduleDetection": "force",
+		"lib": ["es2023"],
+		"types": ["node"],
+
+		/* Strictness */
+		"strict": true,
+		"noImplicitAny": true,
+		"noUncheckedIndexedAccess": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+
+		/* Interoperability */
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		"verbatimModuleSyntax": false,
+		"noUncheckedSideEffectImports": true
+	},
+	"exclude": ["node_modules", "dist"]
+}

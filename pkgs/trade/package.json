@@ -1,0 +1,20 @@
+{
+	"name": "trade",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./abis": "./dist/abis/index.js"
+	},
+	"types": "dist/abis/index.d.ts",
+	"scripts": {
+		"build": "npx tsc",
+		"trade": "node ./dist/main.js"
+	},
+	"dependencies": {
+		"big.js": "^7.0.1",
+		"dotenv": "^16.4.7"
+	},
+	"devDependencies": {
+		"@types/big.js": "^6.2.2"
+	}
+}

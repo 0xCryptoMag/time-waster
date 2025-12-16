@@ -1,0 +1,20 @@
+{
+	"name": "node-env",
+	"version": "1.0.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"node": "npx hardhat node",
+		"steal": "npx hardhat run ./scripts/steal.ts"
+	},
+	"devDependencies": {
+		"@nomicfoundation/hardhat-ignition": "^3.0.6",
+		"@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+		"@types/node": "^22.8.5",
+		"hardhat": "^3.1.0",
+		"trade": "workspace:*"
+	},
+	"dependencies": {
+		"ora": "^9.0.0"
+	}
+}
